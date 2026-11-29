@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:51:20.371181244Z",
+  "generated_at": "2026-11-29T11:59:49.490941717Z",
   "apps": [
     {
       "id": "pharos",
@@ -59,27 +59,27 @@
       },
       "binary": "harbor",
       "open_url": "http://127.0.0.1:9090",
-      "latest_version": "v0.2.4",
-      "published_at": "2026-08-16T22:20:22Z",
+      "latest_version": "v0.3.0",
+      "published_at": "2026-11-28T22:54:44Z",
       "prerelease": false,
       "assets": {
         "darwin/arm64": {
-          "url": "https://github.com/udit-001/harbor/releases/download/v0.2.4/harbor_0.2.4_darwin_arm64.tar.gz",
-          "sha256": "53635b2e561dc2b694dd6ce11a922c967d04628c018c003f56b8b75c934d0ea7",
-          "size": 5535133,
-          "filename": "harbor_0.2.4_darwin_arm64.tar.gz"
+          "url": "https://github.com/udit-001/harbor/releases/download/v0.3.0/harbor_0.3.0_darwin_arm64.tar.gz",
+          "sha256": "e37ef5a8496d956a65146f5a4a3b5904859fdf0b8faf9de8bf900ed768819a54",
+          "size": 6496682,
+          "filename": "harbor_0.3.0_darwin_arm64.tar.gz"
         },
         "linux/amd64": {
-          "url": "https://github.com/udit-001/harbor/releases/download/v0.2.4/harbor_0.2.4_linux_amd64.tar.gz",
-          "sha256": "5b041134e875dddcd5b366402ceeac9e3d9ca89ff988460e351a161e307addc2",
-          "size": 5711205,
-          "filename": "harbor_0.2.4_linux_amd64.tar.gz"
+          "url": "https://github.com/udit-001/harbor/releases/download/v0.3.0/harbor_0.3.0_linux_amd64.tar.gz",
+          "sha256": "2b6951354c7de75ff0f073fb715603f9f3f56d4cb7359febdf9ef6546475c805",
+          "size": 6696569,
+          "filename": "harbor_0.3.0_linux_amd64.tar.gz"
         },
         "windows/amd64": {
-          "url": "https://github.com/udit-001/harbor/releases/download/v0.2.4/harbor_0.2.4_windows_amd64.exe",
-          "sha256": "533b7b2d9b0cc41026f62259969727c1ec056db0b7f78ebe7a6bca892fc93824",
-          "size": 14361088,
-          "filename": "harbor_0.2.4_windows_amd64.exe"
+          "url": "https://github.com/udit-001/harbor/releases/download/v0.3.0/harbor_0.3.0_windows_amd64.exe",
+          "sha256": "e5ed9266281b8f2f2def60f0891387a0c52f97c987ad7423084294620604f57d",
+          "size": 17114624,
+          "filename": "harbor_0.3.0_windows_amd64.exe"
         }
       }
     },
